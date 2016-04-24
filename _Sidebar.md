@@ -6,3 +6,4 @@
 
 **Windows**
 * [PowerShell Commands](https://github.com/stefanmerkel/Workspace/wiki/PowerShell-Commands)
+* [Homebrew](https://github.com/stefanmerkel/Workspace/wiki/Homebrew)
