@@ -5,5 +5,5 @@
 **OS X**
 
 ```sh
-$
+$ git clone https://github.com/stefanmerkel/Workspace/
 ```
