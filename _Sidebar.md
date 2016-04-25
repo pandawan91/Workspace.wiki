@@ -7,3 +7,4 @@
 
 **Windows**
 * [PowerShell Commands](https://github.com/stefanmerkel/Workspace/wiki/PowerShell-Commands)
+* [InitSetup on Windows 10](https://github.com/stefanmerkel/Workspace/wiki/PowerShell-Commands)
