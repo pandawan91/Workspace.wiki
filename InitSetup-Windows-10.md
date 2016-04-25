@@ -6,8 +6,4 @@
 
 ## Powershell
 Start Powershell and set the ExecutionPolicy to "Unrestricted", so you can run the initWorkspaceOnWindows10.ps1 script.
-First, it will install the Paket-Manager "chocolatey", then all apps below:
-
-- Google Chrome
-- Notepad++
-- Visual Studio 2015 Enterprise
+First, it will install the Paket-Manager "chocolatey" and all packages + plugins for atom
